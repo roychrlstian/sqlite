@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!--
+      This is the primary theme for your application.
+      It inherits from the Base.Theme.Sqlite, which provides all the core attributes.
+    -->
+    <style name="Theme.Sqlite" parent="Base.Theme.Sqlite" />
+
+    <!--
+      This is your base application theme.
+      It correctly uses a Material 3 AppCompat theme as its parent,
+      which is required for AppCompatActivity and resolves the crash.
+    -->
+    <style name="Base.Theme.Sqlite" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your theme here if needed. -->
+        <!-- e.g. <item name="colorPrimary">@color/my_light_primary</item> -->
+
+        <!--
+          This line is the key to fixing overdraw.
+          It tells the system not to draw a default background for the window,
+          allowing your layout's background to be the only one drawn.
+        -->
+        <item name="android:windowBackground">@null</item>
+    </style>
+
+</resources>

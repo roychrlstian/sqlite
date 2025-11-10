@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Sqlite</string>
+    <string name="remember">Remember me</string>
+    <string name="login">login</string>
+    <string name="register">register</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="confirm">Confirm Password</string>
+
+    <string name="create_account">Create an Account</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="username">Username</string>
+    <string name="email">Email</string>
+
+    <string name="data_layout_title">Saved Accounts</string>
+    <string name="data_header_password">Password</string>
+    <string name="data_empty_message">No saved accounts found.</string>
+
+    <string name="no_account_register">Don\'t have an account? Register</string>
+
+    <string name="toast_empty_credentials">Please enter both username and password</string>
+    <string name="toast_login_success">Login Successful! Welcome %1$s</string>
+    <string name="toast_invalid_credentials">Invalid username or password</string>
+
+</resources>
